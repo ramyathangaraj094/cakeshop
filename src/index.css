@@ -1,0 +1,20 @@
+*{
+margin: 0;
+padding: 0;
+}
+
+.zoom-animation {
+  animation: zoomInOut 1.5s infinite;
+}
+@keyframes zoomInOut {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
